@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Ops Report — Portfolio Demo</title>
+<style>
+  :root { --ink: #1c2733; --muted: #5b6b7b; --line: #dde4ea; --head: #f4f7fa; --accent: #14532d; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: var(--ink); margin: 0; background: #fbfaf7; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 40px 28px 64px; }
+  header { border-bottom: 3px solid var(--ink); padding-bottom: 18px; margin-bottom: 28px; }
+  .brand { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 30px; margin: 6px 0 2px; }
+  .date { color: var(--muted); font-size: 14px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  p.lede { font-size: 15px; line-height: 1.55; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 10px 0 4px; background: #fff; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  th { text-align: left; background: var(--head); border-bottom: 2px solid var(--line); padding: 8px 10px; font-weight: 600; }
+  td { border-bottom: 1px solid var(--line); padding: 7px 10px; vertical-align: top; }
+  tbody tr:last-child td { border-bottom: none; }
+  .kv td:first-child { font-weight: 600; width: 260px; }
+  .good { color: var(--accent); font-weight: 600; }
+  footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+  @media print { body { background: #fff; } .wrap { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Portfolio Demo</div>
+    <h1>Lead List Health &amp; Campaign-Readiness Report</h1>
+    <div class="date">Prepared 2026-07-21</div>
+  </header>
+
+  <p class="lede">Your list of <strong>30 leads</strong> yielded
+  <strong class="good">25 campaign-ready contacts</strong> after cleaning.
+  3 unusable records were removed and 2 duplicates were
+  merged &mdash; outreach sent to the raw list would have wasted
+  5 sends (17% of the file) before a single reply.</p>
+
+  <h2>Summary</h2>
+  <table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td>Leads received</td><td>30</td></tr>
+<tr><td>Campaign-ready after cleaning</td><td>25</td></tr>
+<tr><td>Unusable records removed</td><td>3</td></tr>
+<tr><td>Duplicates merged</td><td>2</td></tr>
+<tr><td>Role inboxes flagged (info@, hr@ …)</td><td>2</td></tr>
+<tr><td>Free-mail addresses flagged</td><td>1</td></tr>
+<tr><td>Average readiness score (0–100)</td><td>64</td></tr></tbody></table>
+
+  <h2>Removed records (3)</h2>
+  <table><thead><tr><th>Name</th><th>Company</th><th>Email as supplied</th><th>Reason</th></tr></thead><tbody><tr><td>Mike Ross</td><td>Bluepine Software</td><td>mike[at]bluepine.io</td><td>invalid email</td></tr>
+<tr><td>Sarah Lee</td><td>Cedarstone Media</td><td>sarah.lee@</td><td>invalid email</td></tr>
+<tr><td>Tom Okafor</td><td>Northgate Logistics</td><td>(empty)</td><td>missing email</td></tr></tbody></table>
+
+  <h2>Duplicates merged (2)</h2>
+  <table><thead><tr><th>Kept record</th><th>Merge reason</th></tr></thead><tbody><tr><td>john.tan@acmeanalytics.com</td><td>duplicate email</td></tr>
+<tr><td>priya@novametrics.com</td><td>same person and company</td></tr></tbody></table>
+
+  <h2>Segments</h2>
+  <table><thead><tr><th>Segment</th><th>Leads</th><th>Avg score</th></tr></thead><tbody><tr><td>Decision Maker</td><td>10</td><td>74</td></tr>
+<tr><td>Senior Leader</td><td>7</td><td>69</td></tr>
+<tr><td>Manager</td><td>6</td><td>48</td></tr>
+<tr><td>Contributor</td><td>1</td><td>50</td></tr>
+<tr><td>Unknown</td><td>1</td><td>40</td></tr></tbody></table>
+
+  <h2>Top 10 leads with suggested openers</h2>
+  <table><thead><tr><th>#</th><th>Name</th><th>Title</th><th>Company</th><th>Segment</th><th>Score</th><th>Suggested opener</th></tr></thead><tbody><tr><td>1</td><td>John Tan</td><td>CEO</td><td>Acme Analytics</td><td>Decision Maker</td><td>80</td><td>Noticed Acme Analytics's work in SaaS — curious how you're handling keeping outbound pipeline ahead of churn as you grow.</td></tr>
+<tr><td>2</td><td>Lucia Marquez</td><td>COO</td><td>Harborlight Consulting</td><td>Decision Maker</td><td>75</td><td>Quick question about how Harborlight Consulting is approaching keeping the pipeline warm between engagements this quarter.</td></tr>
+<tr><td>3</td><td>Omar Haddad</td><td>Owner</td><td>Silverbirch Digital</td><td>Decision Maker</td><td>75</td><td>Noticed Silverbirch Digital's work in Agency — curious how you're handling delivery capacity on client campaigns as you grow.</td></tr>
+<tr><td>4</td><td>Dev Sharma</td><td>Founder</td><td>Playforge Interactive</td><td>Decision Maker</td><td>75</td><td>Indie studio with 12 people — nice. Quick question about how Playforge Interactive is approaching wishlist and community growth this quarter.</td></tr>
+<tr><td>5</td><td>Kofi Mensah</td><td>President</td><td>Stonebridge Supply</td><td>Decision Maker</td><td>75</td><td>Noticed Stonebridge Supply's work in Wholesale — curious how you're handling reactivating dormant accounts as you grow.</td></tr>
+<tr><td>6</td><td>Alex Rivera</td><td>Co-Founder</td><td>Tidepool Apps</td><td>Decision Maker</td><td>75</td><td>Quick question about how Tidepool Apps is approaching keeping outbound pipeline ahead of churn this quarter.</td></tr>
+<tr><td>7</td><td>Fatima Zahra</td><td>Owner</td><td>Marrakesh Home</td><td>Decision Maker</td><td>75</td><td>Noticed Marrakesh Home's work in Ecommerce — curious how you're handling repeat-purchase and winback flows as you grow.</td></tr>
+<tr><td>8</td><td>Priya Nair</td><td>VP Growth</td><td>Nova Metrics</td><td>Senior Leader</td><td>73</td><td>Hiring SDRs per careers page — nice. Wondering how your team at Nova Metrics is managing keeping outbound pipeline ahead of churn right now.</td></tr>
+<tr><td>9</td><td>Emma Sokolov</td><td>Head of Marketing</td><td>Quartz &amp; Co</td><td>Senior Leader</td><td>73</td><td>Saw your role leading marketing at Quartz &amp; Co — most teams your size hit a wall on repeat-purchase and winback flows.</td></tr>
+<tr><td>10</td><td>Grace Kim</td><td>VP Sales</td><td>Meridian Ops</td><td>Senior Leader</td><td>73</td><td>Expanding to EU per press release — nice. Wondering how your team at Meridian Ops is managing filling lanes without living in spreadsheets right now.</td></tr></tbody></table>
+
+  <footer>
+    Deliverables included with this report: <strong>cleaned.csv</strong> (campaign-ready list),
+    <strong>drafts.csv</strong> (per-lead openers), <strong>discarded.csv</strong> (audit trail).<br>
+    SAMPLE REPORT — generated from synthetic demonstration data; all people and companies are fictional.
+  </footer>
+</div>
+</body>
+</html>

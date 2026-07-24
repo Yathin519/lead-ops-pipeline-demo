@@ -1,0 +1,14 @@
+{
+  "input": 30,
+  "cleaned": 25,
+  "discarded": 3,
+  "merged": 2,
+  "roleCount": 2,
+  "freeCount": 1,
+  "avgScore": 64,
+  "wastePct": 17,
+  "discardReasons": {
+    "invalid_email": 2,
+    "missing_email": 1
+  }
+}

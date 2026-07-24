@@ -1,0 +1,4 @@
+first_name,last_name,title,company,industry,website,email,linkedin,notes,reason
+Mike,Ross,Head of Sales,Bluepine Software,SaaS,bluepine.io,mike[at]bluepine.io,,,invalid_email
+Sarah,Lee,Marketing Manager,Cedarstone Media,Agency,cedarstone.media,sarah.lee@,,,invalid_email
+Tom,Okafor,Director of Operations,Northgate Logistics,Logistics,northgatelogistics.com,,,Met at LogiCon booth,missing_email

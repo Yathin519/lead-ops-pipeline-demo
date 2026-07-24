@@ -1,0 +1,26 @@
+first_name,last_name,title,company,industry,website,email,linkedin,notes,seniority,score
+John,Tan,CEO,Acme Analytics,SaaS,acmeanalytics.com,john.tan@acmeanalytics.com,linkedin.com/in/johntan-demo,Spoke at SaaSGrowth 2026,Decision Maker,80
+Lucia,Marquez,COO,Harborlight Consulting,Consulting,harborlight.co,lucia@harborlight.co,linkedin.com/in/luciamarquez-demo,,Decision Maker,75
+Omar,Haddad,Owner,Silverbirch Digital,Agency,silverbirch.digital,omar@silverbirch.digital,,White-labels dev work,Decision Maker,75
+Dev,Sharma,Founder,Playforge Interactive,Games,playforge.gg,dev@playforge.gg,,Indie studio with 12 people,Decision Maker,75
+Kofi,Mensah,President,Stonebridge Supply,Wholesale,stonebridgesupply.com,kofi@stonebridgesupply.com,,Distributor with 40 staff,Decision Maker,75
+Alex,Rivera,Co-Founder,Tidepool Apps,SaaS,tidepoolapps.com,alex@tidepoolapps.com,linkedin.com/in/alexrivera-demo,,Decision Maker,75
+Fatima,Zahra,Owner,Marrakesh Home,Ecommerce,marrakeshhome.shop,fatima@marrakeshhome.shop,,Etsy top seller,Decision Maker,75
+Priya,Nair,VP Growth,Nova Metrics,SaaS,novametrics.com,priya@novametrics.com,linkedin.com/in/priyanair-demo,Hiring SDRs per careers page,Senior Leader,73
+Emma,Sokolov,Head of Marketing,Quartz & Co,Ecommerce,quartzandco.shop,emma@quartzandco.shop,linkedin.com/in/emmasokolov-demo,Runs Shopify store,Senior Leader,73
+Grace,Kim,VP Sales,Meridian Ops,Logistics,meridianops.com,grace.kim@meridianops.com,linkedin.com/in/gracekim-demo,Expanding to EU per press release,Senior Leader,73
+Ravi,Patel,CTO,VANTAGE labs,SaaS,vantagelabs.dev,ravi.patel@vantagelabs.dev,,,Decision Maker,70
+Hana,Sato,CFO,Oakline Partners,Finance,oaklinepartners.com,hana.sato@oaklinepartners.com,,,Decision Maker,70
+Aisha,Bello,Director of Marketing,Ironquill Marketing,Agency,ironquill.marketing,aisha@ironquill.marketing,linkedin.com/in/aishabello-demo,,Senior Leader,68
+Marta,Silva,Head of Ops,Cobalt Creative,Agency,cobaltcreative.studio,marta.silva@cobaltcreative.studio,linkedin.com/in/martasilva-demo,,Senior Leader,68
+Dana,Wu,Founder,Driftwood Agency,Agency,driftwoodagency.com,dana.wu@gmail.com,linkedin.com/in/danawu-demo,Posts weekly on LinkedIn,Decision Maker,65
+Iris,Cheng,Marketing Director,Seabright Travel,Travel,seabrighttravel.com,iris.cheng@seabrighttravel.com,,,Senior Leader,63
+Chris,Doyle,VP Engineering,Bluepine Software,SaaS,bluepine.io,chris.doyle@bluepine.io,,,Senior Leader,63
+Leo,Fischer,Account Manager,Copperfield Group,Consulting,copperfieldgroup.com,leo.fischer@copperfieldgroup.com,,,Manager,55
+Nina,Petrova,Operations Manager,Fernline Studios,Media,fernlinestudios.com,nina@fernlinestudios.com,,,Manager,55
+Peter,Vance,Growth Lead,Lumen & Sage,Ecommerce,lumensage.com,peter@lumensage.com,,,Manager,55
+Julia,Braun,Customer Success Manager,Nova Metrics,SaaS,novametrics.com,julia.braun@novametrics.com,,,Manager,55
+Jack,Murray,SDR,Pinnacle Growth,Agency,pinnaclegrowth.agency,jack.murray@pinnaclegrowth.agency,,,Contributor,50
+Sam,Novak,,Westbay Commerce,Ecommerce,westbay.shop,sam.novak@westbay.shop,,,Unknown,40
+Ben,Cole,Marketing Manager,BrightPath Media,Agency,brightpath.media,info@brightpath.media,,,Manager,35
+Maya,Iyer,HR Manager,Copperfield Group,Consulting,copperfieldgroup.com,hr@copperfieldgroup.com,,,Manager,35
