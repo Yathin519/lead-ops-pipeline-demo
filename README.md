@@ -18,3 +18,18 @@ Built with **zero runtime dependencies** — it runs anywhere Node runs. Verifie
 All data here is synthetic sample data.
 
 Files: [`index.html`](index.html) (the report) · [`cleaned.csv`](cleaned.csv) · [`discarded.csv`](discarded.csv) · [`drafts.csv`](drafts.csv) · [`summary.json`](summary.json)
+
+---
+
+## Deployment
+
+**Live:** https://yathin519.github.io/lead-ops-pipeline-demo/
+
+GitHub Pages, branch `master`, path `/`, legacy build. Push to `master` and Pages rebuilds
+automatically — there is no build step and no other host involved.
+
+Published under GitHub user `Yathin519`; the Pages hostname is lowercase `yathin519.github.io`.
+
+This URL is the only publicly linkable proof asset in the ServicesFirst GTM package. It is
+referenced by every proposal template, the Upwork portfolio, and the Fiverr gig specs. Full
+record: `D:\CompanyOS\BUSINESS-INDEX.md` §0.
